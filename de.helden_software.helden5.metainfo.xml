@@ -84,6 +84,43 @@
     </screenshots>
 
     <releases>
+        <release version="5.6.1" date="2026-12-24">
+            <url type="details">https://www.helden-software.de/index.php/2026/12/24/helden-software-5-6-1-mit-web-version/</url>
+            <description>
+                <p><em>Vereinfachte Integration von Helden-Online:</em></p>
+                <ul>
+                    <li>Zugriff über einen Tab in der Liste auf der linken Seite</li>
+                    <li>Schnelle Übertragung mit Rechtsklick auf einen Helden in der Heldenliste</li>
+                    <li>Auch automatische Synchronisation ist möglich</li>
+                    <li>Account-Verwaltung: euer Passwort muss nur einmal eingegeben werden</li>
+                    <li>Helden können via Link für Mitspieler oder den Meister freigegeben werden. Dieser Link lässt sich direkt in der Helden-Software einbinden und permanent nutzen.</li>
+                </ul>
+
+                <p><em>Weitere Features:</em></p>
+                <ul>
+                    <li>Helden-Portraits können direkt aus Dropbox oder Google Drive importiert werden. Sie stehen dann auch auf anderen Geräten oder online zur Verfügung.</li>
+                    <li>Viele Tabellen wie bspw. Zauber-Listen lassen sich durchsuchen (Strg+F) und sortieren</li>
+                    <li>Mirakel-Minus-Talente können im Editor bearbeitet werden</li>
+                    <li>Druckeinstellungen können als Standard für neue Helden gesetzt werden</li>
+                    <li>Nachteil-GP und Schlechte Eigenschaften-Limit kann angepasst werden</li>
+                </ul>
+
+                <p><em>Fehlerkorrekturen:</em></p>
+                <ul>
+                    <li>Diverse Kulturen und Professionen korrigiert (Handwerker, Haus Onachos, DDZ)</li>
+                    <li>Myranische Geweihte, Spätweihe, Karmalqueste</li>
+                    <li>Druck-Ausgabe unter Linux korrigiert (Schriftart etc)</li>
+                    <li>Fernkampf-TP ist jetzt konsistent, inklusive dem Malus bei zu geringer KK</li>
+                    <li>Portraits werden beim Druck nicht mehr verzerrt</li>
+                    <li>Bei SF wie Waffenmeister werden nur noch tatsächlich mögliche Auswahlen angezeigt</li>
+                    <li>Die GP-Kosten-Anpassungen von Vorteilen werden jetzt vor der Generierung korrekt zurückgesetzt</li>
+                    <li>Rückgängig machen von: Zauber aktivieren, AsP zurückkaufen, SO, …</li>
+                    <li>Eigene Rassen, Kulturen, Professionen und Vorteile funktionieren jetzt deutlich stabiler</li>
+                    <li>Diverse Kleinigkeiten und Tippfehler</li>
+                </ul>
+            </description>
+        </release>
+
         <release version="5.6.0" date="2026-09-01">
             <url type="details">https://www.helden-software.de/index.php/2026/09/01/helden-software-5-6-0-erschienen/</url>
             <description>
