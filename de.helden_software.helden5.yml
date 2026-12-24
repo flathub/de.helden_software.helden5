@@ -81,9 +81,9 @@ modules:
 
       - type: extra-data
         filename: helden.jar
-        url: https://www.helden-software.de/down/hs5/050600/helden.jar
-        size: 9737304
-        sha256: 79b9bb2c21d34059ca82814bf60e9eadd514415bfc21f0e28257ce047f8aa2b0
+        url: https://www.helden-software.de/down/hs5/050601/helden.jar
+        size: 9909721
+        sha256: 36a06ebeb36488eb940161ef78213e3a15c405f809b42734f4a54417cd2aabe0
 
       - type: file
         path: de.helden_software.helden5.metainfo.xml
